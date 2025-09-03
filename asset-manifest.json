@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/projectt/static/css/main.77abb127.css",
+    "main.js": "/projectt/static/js/main.633123c9.js",
+    "static/js/453.9290b138.chunk.js": "/projectt/static/js/453.9290b138.chunk.js",
+    "index.html": "/projectt/index.html",
+    "main.77abb127.css.map": "/projectt/static/css/main.77abb127.css.map",
+    "main.633123c9.js.map": "/projectt/static/js/main.633123c9.js.map",
+    "453.9290b138.chunk.js.map": "/projectt/static/js/453.9290b138.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77abb127.css",
+    "static/js/main.633123c9.js"
+  ]
+}
